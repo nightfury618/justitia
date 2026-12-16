@@ -88,8 +88,8 @@ get-tools:
 	@# go get -u golang.org/x/tools/cmd/gomvpkg
 
 	# thirdparty tools
-	go get -u github.com/stretchr/testify
-	go get -u github.com/DSiSc/monkey
+	go get github.com/stretchr/testify@latest
+	go get github.com/DSiSc/monkey@latest
 	@# go get -u github.com/kardianos/govendor
 	@# go get -u github.com/axw/gocov/...
 	@# go get -u github.com/client9/misspell/cmd/misspell

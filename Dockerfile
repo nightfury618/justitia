@@ -1,10 +1,11 @@
-FROM golang:1.10
+FROM golang:1.26
 
 WORKDIR /go/src/github.com/DSiSc/justitia
 COPY . .
 
+RUN go mod tidy
 RUN make fetch-deps
-RUN go install -v ./...
+RUN make install
 
 EXPOSE 47768
 EXPOSE 47780
